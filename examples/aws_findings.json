@@ -1,0 +1,56 @@
+{
+  "Findings": [
+    {
+      "Id": "gd-0001",
+      "ProductName": "GuardDuty",
+      "Title": "API GetCallerIdentity was invoked from an unusual location",
+      "Severity": {"Label": "MEDIUM"},
+      "CreatedAt": "2026-12-20T03:12:00Z",
+      "RecordState": "ACTIVE",
+      "Workflow": {"Status": "NEW"},
+      "Resources": [{
+        "Type": "AwsIamAccessKey",
+        "Id": "AWS::IAM::AccessKey:AKIAEXAMPLE000000001",
+        "Details": {"AwsIamAccessKey": {"PrincipalName": "noeul-cli"}}
+      }]
+    },
+    {
+      "Id": "insp-0002",
+      "ProductName": "Inspector",
+      "Title": "Package vulnerability in container image payment-api",
+      "Severity": {"Label": "HIGH"},
+      "CreatedAt": "2026-12-26T01:00:00Z",
+      "RecordState": "ACTIVE",
+      "Workflow": {"Status": "NEW"},
+      "Resources": [{
+        "Type": "AwsEcrContainerImage",
+        "Id": "arn:aws:ecr:ap-northeast-2:111122223333:repository/payment-api",
+        "Tags": {"Env": "prod"}
+      }]
+    },
+    {
+      "Id": "insp-0003",
+      "ProductName": "Inspector",
+      "Title": "Package vulnerability in container image sandbox",
+      "Severity": {"Label": "HIGH"},
+      "CreatedAt": "2026-12-26T01:00:00Z",
+      "RecordState": "ACTIVE",
+      "Workflow": {"Status": "NEW"},
+      "Resources": [{
+        "Type": "AwsEcrContainerImage",
+        "Id": "arn:aws:ecr:ap-northeast-2:111122223333:repository/sandbox",
+        "Tags": {"Env": "dev"}
+      }]
+    },
+    {
+      "Id": "sh-0004",
+      "ProductName": "Security Hub",
+      "Title": "S3 general purpose buckets should block public access",
+      "Severity": {"Label": "HIGH"},
+      "CreatedAt": "2026-11-30T09:00:00Z",
+      "RecordState": "ACTIVE",
+      "Workflow": {"Status": "RESOLVED"},
+      "Resources": [{"Type": "AwsS3Bucket", "Id": "arn:aws:s3:::example-assets"}]
+    }
+  ]
+}

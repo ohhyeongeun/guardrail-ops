@@ -1,0 +1,27 @@
+# 점검 기준. 바꿀 때는 Pull Request로 검토 기록을 남긴다.
+
+[limits]
+dormant_days = 90
+edr_stale_days = 7
+patch_max_days = 45
+exception_max_days = 90
+
+[sla_days]  # 처음 발견한 날부터 조치 기한까지의 일수
+critical = 1
+high = 7
+medium = 30
+low = 90
+
+[exceptions]
+non_exemptible = ["ID-01"]
+
+[groups]  # 그룹별로 허용하는 부서
+security-admin = ["Security"]
+aws-prod = ["Engineering"]
+finance-db = ["Finance"]
+warehouse = ["Data"]
+crm = ["Marketing"]
+
+# 내보낸 파일의 열 이름이 다르면 여기에 적는다.
+# [columns.accounts]
+# account_id = "userPrincipalName"

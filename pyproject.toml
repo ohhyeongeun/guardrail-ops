@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guardrail-ops"
+version = "0.1.0"
+description = "인사·계정·단말·AWS 탐지 결과를 사람 기준으로 연결하는 보안 운영 점검 CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+guardrail = "guardrail_ops.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

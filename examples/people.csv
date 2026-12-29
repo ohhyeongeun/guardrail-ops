@@ -1,0 +1,11 @@
+employee_id,name,email,department,status,end_date
+E001,김하늘,haneul@example.com,Security,active,
+E002,이바다,bada@example.com,Engineering,active,
+E003,박노을,noeul@example.com,Engineering,terminated,2026-12-11
+E004,최가람,garam@example.com,Finance,active,
+E005,정이슬,iseul@example.com,Marketing,active,
+E006,한누리,nuri@example.com,Data,active,
+E007,오솔길,solgil@example.com,Engineering,terminated,2026-12-26
+E008,윤새벽,saebyeok@example.com,Finance,leave,
+E009,문별,byeol@example.com,Engineering,active,2027-01-15
+E010,서마루,maru@example.com,Data,active,

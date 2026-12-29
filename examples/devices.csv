@@ -1,0 +1,10 @@
+device_id,owner_email,os,edr_last_seen,disk_encrypted,last_patch
+MAC-001,haneul@example.com,macOS 26,2026-12-29,true,2026-12-16
+MAC-002,bada@example.com,macOS 26,2026-12-29,true,2026-10-20
+WIN-003,noeul@example.com,Windows 11,2026-12-11,true,2026-12-09
+WIN-004,garam@example.com,Windows 11,2026-12-29,false,2026-12-10
+MAC-005,iseul@example.com,macOS 26,2026-12-12,true,2026-12-15
+WIN-006,nuri@example.com,Windows 11,2026-12-29,,2026-12-10
+WIN-008,saebyeok@example.com,Windows 11,2026-08-31,true,2026-08-12
+MAC-009,byeol@example.com,macOS 26,2026-12-29,true,2026-12-16
+MAC-010,maru@example.com,macOS 26,2026-12-28,true,2026-12-16

@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+out/
+site/
+# 가명과 실제 값의 대응표는 절대 커밋하지 않는다
+*mapping*.json

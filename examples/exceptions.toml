@@ -1,0 +1,26 @@
+[[exception]]
+control = "EP-03"
+subject = "MAC-002"
+reason = "빌드 도구가 최신 OS와 호환되지 않아 업데이트 보류"
+alternative = "운영망 접근 차단, EDR 탐지 정책 강화, 별도 빌드 단말 사용"
+approved_by = "haneul@example.com"
+approved_on = 2026-12-07
+expires_on = 2027-01-31
+
+[[exception]]
+control = "ID-05"
+subject = "idp/saebyeok@example.com"
+reason = "휴직 중이며 복직 예정"
+alternative = "휴직 기간 모든 앱 접근 차단, 복직 시 MFA 재등록"
+approved_by = "haneul@example.com"
+approved_on = 2026-12-01
+expires_on = 2027-02-26
+
+[[exception]]
+control = "EP-02"
+subject = "WIN-004"
+reason = "회계 프로그램 호환성 확인 중"
+alternative = "사내에서만 사용하고 외부 반출 금지"
+approved_by = "haneul@example.com"
+approved_on = 2026-11-02
+expires_on = 2026-12-15

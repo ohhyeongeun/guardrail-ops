@@ -1,0 +1,17 @@
+system,account_id,kind,owner_email,status,privilege,mfa,last_login,groups
+idp,haneul@example.com,human,haneul@example.com,active,admin,true,2026-12-29,security-admin
+idp,bada@example.com,human,bada@example.com,active,user,true,2026-12-29,aws-prod
+idp,noeul@example.com,human,noeul@example.com,suspended,user,true,2026-12-11,aws-prod
+idp,garam@example.com,human,garam@example.com,active,user,true,2026-12-28,finance-db
+idp,iseul@example.com,human,iseul@example.com,active,user,true,2026-12-29,crm;finance-db
+idp,nuri@example.com,human,nuri@example.com,active,user,,2026-12-29,warehouse
+idp,solgil@example.com,human,solgil@example.com,active,user,true,2026-12-24,aws-prod
+idp,saebyeok@example.com,human,saebyeok@example.com,active,user,true,2026-08-31,finance-db
+idp,byeol@example.com,human,byeol@example.com,active,user,true,2026-12-29,aws-prod
+idp,maru@example.com,human,maru@example.com,active,user,true,2026-12-29,warehouse;bi-beta
+aws,noeul-cli,human,noeul@example.com,active,admin,false,2026-12-20,
+aws,bada-cli,human,bada@example.com,active,user,false,2026-12-27,
+aws,deploy-bot,service,noeul@example.com,active,admin,,2026-12-29,
+db,garam_ro,human,garam@example.com,active,user,true,2026-12-22,finance-db
+db,tmp_migration,human,,active,admin,,2026-05-02,
+vpn,nuri-vpn,human,nuri@example.com,active,user,true,2026-07-14,
